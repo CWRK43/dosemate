@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="DoseMate preview: patient mode with very large type and a giant Taken button, beside caregiver schedule and stock cards">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b5cad"/><stop offset="1" stop-color="#063a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="64" y="92" font-family="system-ui,sans-serif" font-size="54" font-weight="800" fill="#ffffff">DoseMate</text>
+  <text x="64" y="136" font-family="system-ui,sans-serif" font-size="26" fill="#cfe6f8">Family medication schedule — caregiver mode + large-type patient mode</text>
+
+  <!-- Patient phone (hero) -->
+  <g>
+    <rect x="64" y="176" width="400" height="410" rx="36" fill="#000000"/>
+    <rect x="64" y="176" width="400" height="410" rx="36" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="3"/>
+    <text x="264" y="228" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="800" letter-spacing="3" fill="#9fd0ff">DOSEMATE</text>
+    <text x="264" y="292" text-anchor="middle" font-family="system-ui,sans-serif" font-size="40" font-weight="800" fill="#ffd54d">Today · 08:00</text>
+    <text x="264" y="356" text-anchor="middle" font-family="system-ui,sans-serif" font-size="52" font-weight="900" fill="#ffffff">Vitamin D</text>
+    <text x="264" y="408" text-anchor="middle" font-family="system-ui,sans-serif" font-size="36" font-weight="700" fill="#ffffff">1 tablet</text>
+    <rect x="104" y="440" width="320" height="92" rx="24" fill="#1db954"/>
+    <text x="264" y="500" text-anchor="middle" font-family="system-ui,sans-serif" font-size="40" font-weight="900" fill="#000000">I took it</text>
+    <text x="264" y="566" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19" fill="#c8d6e2">Reminder only — not medical advice</text>
+  </g>
+
+  <!-- Caregiver cards -->
+  <g font-family="system-ui,sans-serif">
+    <rect x="520" y="176" width="616" height="188" rx="24" fill="#ffffff"/>
+    <text x="556" y="224" font-size="28" font-weight="800" fill="#14202b">Today</text>
+    <text x="556" y="268" font-size="30" font-weight="800" fill="#0b5cad">08:00</text>
+    <text x="660" y="268" font-size="26" font-weight="700" fill="#14202b">Vitamin D · 1 tablet · for Mum</text>
+    <rect x="556" y="292" width="150" height="52" rx="12" fill="#137333"/>
+    <text x="631" y="327" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Taken</text>
+    <rect x="722" y="292" width="120" height="52" rx="12" fill="#ffffff" stroke="#cfdde8" stroke-width="2"/>
+    <text x="782" y="327" text-anchor="middle" font-size="24" font-weight="700" fill="#14202b">Skip</text>
+    <text x="890" y="327" font-size="23" fill="#52636f">7 days: 92% taken</text>
+
+    <rect x="520" y="388" width="616" height="198" rx="24" fill="#ffffff"/>
+    <text x="556" y="436" font-size="28" font-weight="800" fill="#14202b">Stock &amp; doctor report</text>
+    <text x="556" y="482" font-size="25" fill="#14202b">Stock: 9 left · ~4 days · </text>
+    <text x="888" y="482" font-size="25" font-weight="800" fill="#8a5a00">low stock</text>
+    <rect x="556" y="508" width="320" height="18" rx="9" fill="#e3edf5"/>
+    <rect x="556" y="508" width="86" height="18" rx="9" fill="#e0a100"/>
+    <text x="556" y="562" font-size="23" fill="#52636f">Printable summary · JSON backup · works offline · data stays on-device</text>
+  </g>
+</svg>

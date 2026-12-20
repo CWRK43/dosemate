@@ -1,0 +1,108 @@
+:root{
+  --blue:#0b5cad;--blue-dark:#084a8a;--ink:#14202b;--muted:#52636f;--bg:#eef4f9;
+  --card:#fff;--line:#cfdde8;--green:#137333;--green-bg:#e6f4ea;--amber:#8a5a00;
+  --amber-bg:#fef7e0;--red:#b3261e;--radius:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Naskh Arabic",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.5}
+[dir="auto"]{unicode-bidi:plaintext}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button,input,textarea{font:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 24px}
+.topbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  max-width:760px;margin:0 auto;padding:16px}
+.brand{display:flex;gap:12px;align-items:center}
+.brand h1{margin:0;font-size:1.6rem;line-height:1.1}
+.brand p{margin:0;color:var(--muted)}
+.top-actions{display:flex;gap:8px;flex-wrap:wrap}
+.disclaimer{max-width:760px;margin:0 auto 16px;padding:12px 16px;background:var(--amber-bg);
+  border:1px solid #e6cf8a;border-radius:var(--radius);width:calc(100% - 32px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(20,32,43,.06)}
+.card h2{margin:0 0 8px;font-size:1.25rem}
+.muted{color:var(--muted)}.small{font-size:.9rem}.empty{color:var(--muted)}
+.banner{background:var(--amber-bg);border:1px solid #e6cf8a;border-radius:10px;padding:10px 12px;font-weight:600}
+.warn{color:var(--amber);font-weight:700}
+.btn{appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:10px 16px;min-height:48px;cursor:pointer;font-weight:600}
+.btn:hover{border-color:var(--blue)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-dark)}
+.btn.danger{color:var(--red);border-color:#e3b3b0}
+.btn.taken{background:var(--green);border-color:var(--green);color:#fff;font-size:1.1rem;padding:14px 22px}
+.btn.skip{font-size:1.1rem;padding:14px 18px}
+.file-btn{display:inline-flex;align-items:center;cursor:pointer}
+.file-btn:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.hint{display:block;font-weight:400;color:var(--muted);font-size:.9rem;margin-top:4px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));
+  z-index:10;max-width:min(92vw,560px);margin:0;padding:12px 18px;border-radius:12px;
+  background:var(--ink);color:#fff;font-weight:600;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+.dose{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;
+  border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 10px}
+.dose.taken{background:var(--green-bg);border-color:#a8dab5}
+.dose.skipped{opacity:.75}
+.dose.overdue{border-color:#e6cf8a;background:var(--amber-bg)}
+.dose-main{display:flex;flex-direction:column;gap:2px;min-width:180px;flex:1}
+.dose-time{font-size:1.35rem;font-weight:800;font-variant-numeric:tabular-nums}
+.dose-name{font-size:1.15rem;font-weight:700}
+.dose-detail,.dose-notes{color:var(--muted)}
+.dose-status{font-weight:700;color:var(--green)}
+.dose-status.warn{color:var(--amber)}
+.dose-actions{display:flex;gap:8px}
+.adherence{border-top:1px solid var(--line);margin-top:12px;padding-top:8px}
+.adherence p{margin:4px 0;font-weight:600}
+.med{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;
+  border:1px solid var(--line);border-radius:12px;padding:12px;margin:0 0 10px}
+.med.low{border-color:#e6cf8a;background:var(--amber-bg)}
+.med h3{margin:0 0 4px}.med p{margin:2px 0}
+.med-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.refill{display:flex;align-items:center;gap:6px;font-weight:600}
+.refill input{width:76px;padding:10px;border:1px solid var(--line);border-radius:10px;min-height:48px}
+form label{display:block;font-weight:600;margin:0 0 12px}
+form input,form textarea{display:block;width:100%;margin-top:6px;padding:12px;min-height:48px;
+  border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-weight:400}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row>label{flex:1;min-width:150px}
+.row.actions{align-items:center;margin:8px 0}
+#reportBody ul{padding-inline-start:22px}
+footer{padding-bottom:32px}
+
+/* ===== Patient mode: very large type, high contrast, minimal controls ===== */
+body.patient{background:#000;color:#fff}
+#patientView{min-height:100dvh;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;text-align:center;padding:24px 16px;gap:20px;background:#000;color:#fff}
+#patientView[hidden]{display:none}
+.patient-brand{font-size:1.4rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin:0;color:#9fd0ff}
+.patient-when{font-size:clamp(2rem,9vw,3.4rem);font-weight:800;margin:0;color:#ffd54d}
+.patient-name{font-size:clamp(2.6rem,12vw,5rem);font-weight:900;line-height:1.1;margin:8px 0;overflow-wrap:anywhere}
+.patient-dose{font-size:clamp(2rem,9vw,3.6rem);font-weight:700;margin:0}
+.patient-sub{font-size:clamp(1.4rem,6vw,2rem);margin:8px 0;color:#dbe9f5}
+.patient-none{font-size:clamp(2rem,9vw,3.4rem);font-weight:800}
+.patient-taken{appearance:none;border:none;border-radius:24px;background:#1db954;color:#000;
+  font-size:clamp(2.2rem,10vw,3.6rem);font-weight:900;padding:28px 40px;min-height:120px;
+  width:min(560px,100%);cursor:pointer}
+.patient-taken:focus-visible{outline:5px solid #fff;outline-offset:3px}
+#patientView :focus-visible{outline:4px solid #fff;outline-offset:3px}
+.patient-exit{appearance:none;background:transparent;color:#fff;border:2px solid #fff;border-radius:14px;
+  font-size:1.3rem;font-weight:700;padding:16px 24px;min-height:64px;cursor:pointer}
+.patient-disclaimer{font-size:1.1rem;color:#c8d6e2;margin:0}
+
+@media (max-width:520px){
+  .dose-actions{width:100%}.dose-actions .btn{flex:1}
+  .top-actions .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* ===== Print: doctor report only ===== */
+@media print{
+  body{background:#fff;color:#000}
+  .topbar,.disclaimer,footer,.no-print,.toast{display:none!important}
+  .card{display:none;box-shadow:none;border:none;padding:0}
+  #reportSection{display:block}
+  #patientView{display:none!important}
+  #caregiverView{display:block!important}
+  a{color:#000;text-decoration:none}
+}
