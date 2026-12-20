@@ -1,6 +1,6 @@
 {
     "background_color": "#eef4f9",
-    "description": "Private, offline family medication schedule with caregiver mode, a large-type patient mode, stock counting and a printable doctor report. Reminder tool only, not medical advice.",
+    "description": "Private, offline family medication schedule with caregiver mode, a large-type patient mode, stock counting and a printable doctor report. English/Persian (فارسی). Reminder tool only, not medical advice. فقط یادآور است، نه توصیهٔ پزشکی.",
     "dir": "ltr",
     "display": "standalone",
     "id": ".",
@@ -31,7 +31,7 @@
         }
     ],
     "lang": "en",
-    "name": "DoseMate \u2014 Family Medication Schedule",
+    "name": "DoseMate — Family Medication Schedule",
     "orientation": "portrait",
     "scope": ".",
     "short_name": "DoseMate",

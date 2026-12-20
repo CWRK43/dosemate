@@ -1,7 +1,10 @@
 # DoseMate
 
+**English** · [فارسی](README.fa.md)
+
 **A private, offline family medication schedule — with a caregiver mode for whoever
-organizes the pills, and a very-large-type patient mode for whoever takes them.**
+organizes the pills, and a very-large-type patient mode for whoever takes them.
+Bilingual English/Persian (فارسی) interface.**
 
 ![DoseMate preview: patient mode with huge type and a giant “I took it” button, beside caregiver schedule and stock cards](preview.svg)
 
@@ -47,9 +50,13 @@ stored in your browser on your device and works fully offline after the first lo
   reminder.
 - **Demo data & clear-all** — a clearly labeled demo-data button to explore safely, and
   a clear-all that wipes everything from the device.
-- **RTL-friendly** — English UI with correct right-to-left handling: names and notes in
-  Persian, Arabic or other RTL scripts render in the right direction (`dir="auto"`), and
-  an RTL/LTR toggle flips the whole layout.
+- **Bilingual English/Persian** — a clear **EN / فارسی** language switch in both
+  caregiver and patient mode. Persian is fully right-to-left with Persian digits,
+  times and (Jalali) dates; English is left-to-right. A Persian browser language
+  selects Persian on first run. The language choice is stored under its own key,
+  separate from health data, so switching language never touches people,
+  medications or the log. Names and notes in RTL scripts also render in the right
+  direction (`dir="auto"`) in either language.
 - **Installable & offline** — web app manifest (192/512px and maskable PNG icons plus
   SVG, Apple touch icon), install-prompt handling with an in-app hint, and a versioned
   stale-while-revalidate service worker for the app shell, so updates are picked up
@@ -92,7 +99,8 @@ python3 -m http.server 8000
 
 ### Tests
 
-Pure schedule/adherence/stock logic is covered by Node's built-in test runner:
+Pure schedule/adherence/stock logic and English/Persian translation coverage
+are covered by Node's built-in test runner:
 
 ```sh
 node --check app.js && node --check sw.js
@@ -105,7 +113,7 @@ node --test tests/*.test.js
 | --- | --- |
 | `index.html` | Caregiver + patient views, forms, report section |
 | `styles.css` | Mobile-first styles, patient mode, print stylesheet |
-| `app.js` | Pure logic (schedule, adherence, stock) + UI, storage, notifications |
+| `app.js` | Pure logic (schedule, adherence, stock), EN/FA strings + UI, storage, notifications |
 | `manifest.webmanifest` | Install metadata (`standalone`, `start_url`/`scope` = `.`) |
 | `sw.js` | Versioned stale-while-revalidate offline shell |
 | `tests/` | Node tests for the pure logic |
@@ -120,7 +128,7 @@ invalid entries dropped, ids made unique) before they replace your data.
 - [ ] Per-person filter in caregiver mode
 - [ ] Snooze / “remind me in 15 minutes” while the app is open
 - [ ] Weekly pill-organizer view
-- [ ] More UI languages (the RTL groundwork is already in place)
+- [x] More UI languages (Persian added; English/Persian bilingual)
 - [ ] Optional encrypted backup file
 
 Deliberately **not** planned: interaction checking, dose recommendations, or any other

@@ -18,102 +18,110 @@
 <p id="toast" class="toast" aria-hidden="true" hidden></p>
 
 <!-- ===== Patient mode: very large type, one job ===== -->
-<main id="patientView" hidden aria-label="Patient mode">
+<main id="patientView" hidden data-i18n-aria="patientAria" aria-label="Patient mode">
+  <div class="lang-switch patient-lang" role="group" data-i18n-aria="language" aria-label="Language">
+    <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" class="lang-btn" data-lang="fa" aria-pressed="false">فارسی</button>
+  </div>
   <p class="patient-brand">DoseMate</p>
   <div id="patientNext" aria-live="polite"></div>
-  <button type="button" id="patientTaken" class="patient-taken">I took it</button>
-  <button type="button" id="exitPatient" class="patient-exit">Caregiver mode</button>
-  <p class="patient-disclaimer">Reminder only — not medical advice.<br>Follow your prescriber&rsquo;s instructions.</p>
+  <button type="button" id="patientTaken" class="patient-taken" data-i18n="patientTaken">I took it</button>
+  <button type="button" id="exitPatient" class="patient-exit" data-i18n="caregiverMode">Caregiver mode</button>
+  <p class="patient-disclaimer"><span data-i18n="patientDisclaimer1">Reminder only — not medical advice.</span><br>
+  <span data-i18n="patientDisclaimer2">Follow your prescriber&rsquo;s instructions.</span></p>
 </main>
 
 <!-- ===== Caregiver mode ===== -->
 <div id="caregiverView">
 <header class="topbar">
   <div class="brand"><img src="icon.svg" alt="" width="40" height="40"><div>
-    <h1>DoseMate</h1><p>Family medication schedule</p></div></div>
+    <h1>DoseMate</h1><p data-i18n="brandTagline">Family medication schedule</p></div></div>
   <div class="top-actions">
-    <button type="button" id="installBtn" class="btn ghost" hidden>Install app</button>
-    <button type="button" id="dirToggle" class="btn ghost" title="Switch layout direction for right-to-left languages">RTL / LTR</button>
-    <button type="button" id="toPatient" class="btn primary">Patient mode</button>
+    <div class="lang-switch" role="group" data-i18n-aria="language" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang-btn" data-lang="fa" aria-pressed="false">فارسی</button>
+    </div>
+    <button type="button" id="installBtn" class="btn ghost" data-i18n="installApp" hidden>Install app</button>
+    <button type="button" id="toPatient" class="btn primary" data-i18n="patientMode">Patient mode</button>
   </div>
 </header>
 
-<p class="disclaimer" role="note"><strong>Reminder tool only — not medical advice.</strong>
-DoseMate does not check interactions or doses. Always follow your prescriber&rsquo;s instructions,
-and ask a doctor or pharmacist if anything is unclear. In an emergency, contact local emergency services.</p>
+<p class="disclaimer" role="note"><strong data-i18n="disclaimerStrong">Reminder tool only — not medical advice.</strong>
+<span data-i18n="disclaimerBody">DoseMate does not check interactions or doses. Always follow your prescriber&rsquo;s instructions,
+and ask a doctor or pharmacist if anything is unclear. In an emergency, contact local emergency services.</span></p>
 
 <main class="wrap">
   <section aria-labelledby="todayH" class="card">
-    <h2 id="todayH">Today</h2>
+    <h2 id="todayH" data-i18n="today">Today</h2>
     <p id="todayDate" class="muted"></p>
     <p id="lowStockBanner" class="banner" hidden></p>
     <div id="todayList"></div>
-    <div class="adherence" aria-label="Adherence summary">
+    <div class="adherence" data-i18n-aria="adherenceAria" aria-label="Adherence summary">
       <p id="adh7"></p><p id="adh30"></p>
-      <p class="muted small">Counts doses already due that were marked taken. It reflects what was recorded here, not proof a dose was swallowed.</p>
+      <p class="muted small" data-i18n="adherenceNote">Counts doses already due that were marked taken. It reflects what was recorded here, not proof a dose was swallowed.</p>
     </div>
   </section>
 
   <section aria-labelledby="medsH" class="card">
-    <h2 id="medsH">Medications &amp; stock</h2>
+    <h2 id="medsH" data-i18n="medsStock">Medications &amp; stock</h2>
     <div id="medList"></div>
   </section>
 
   <section aria-labelledby="formTitle" class="card">
-    <h2 id="formTitle">Add medication</h2>
+    <h2 id="formTitle" data-i18n="addMedication">Add medication</h2>
     <form id="medForm">
-      <label>Person (family member)
-        <input id="fPerson" type="text" dir="auto" autocomplete="off" maxlength="80" placeholder="e.g. Mum"></label>
-      <label>Medication name *
-        <input id="fName" type="text" dir="auto" required autocomplete="off" maxlength="120" placeholder="e.g. Vitamin D"></label>
-      <label>Dose text *
-        <input id="fDose" type="text" dir="auto" required autocomplete="off" maxlength="80" placeholder="e.g. 1 tablet"></label>
-      <label>Times per day (24-hour HH:MM, comma-separated) *
-        <input id="fTimes" type="text" dir="ltr" required inputmode="numeric" autocomplete="off" maxlength="200" placeholder="08:00, 20:00">
-        <span class="hint">Every day at these times. A dose earlier today than when you add this medication will not count as missed.</span></label>
+      <label><span data-i18n="fPerson">Person (family member)</span>
+        <input id="fPerson" type="text" dir="auto" autocomplete="off" maxlength="80" data-i18n-placeholder="fPersonPh" placeholder="e.g. Mum"></label>
+      <label><span data-i18n="fName">Medication name *</span>
+        <input id="fName" type="text" dir="auto" required autocomplete="off" maxlength="120" data-i18n-placeholder="fNamePh" placeholder="e.g. Vitamin D"></label>
+      <label><span data-i18n="fDose">Dose text *</span>
+        <input id="fDose" type="text" dir="auto" required autocomplete="off" maxlength="80" data-i18n-placeholder="fDosePh" placeholder="e.g. 1 tablet"></label>
+      <label><span data-i18n="fTimes">Times per day (24-hour HH:MM, comma-separated) *</span>
+        <input id="fTimes" type="text" dir="ltr" required inputmode="numeric" autocomplete="off" maxlength="200" data-i18n-placeholder="fTimesPh" placeholder="08:00, 20:00">
+        <span class="hint" data-i18n="fTimesHint">Every day at these times. A dose earlier today than when you add this medication will not count as missed.</span></label>
       <div class="row">
-        <label>Stock count (units; 1 used per dose taken)
-          <input id="fStock" type="number" min="0" max="999999" step="1" value="30" inputmode="numeric"></label>
-        <label>Low-stock warning at
-          <input id="fLow" type="number" min="0" max="999999" step="1" value="7" inputmode="numeric"></label>
+        <label><span data-i18n="fStock">Stock count (units; 1 used per dose taken)</span>
+          <input id="fStock" type="text" inputmode="numeric" autocomplete="off" maxlength="9" value="30"></label>
+        <label><span data-i18n="fLow">Low-stock warning at</span>
+          <input id="fLow" type="text" inputmode="numeric" autocomplete="off" maxlength="9" value="7"></label>
       </div>
-      <label>Notes
-        <textarea id="fNotes" dir="auto" rows="2" maxlength="500" placeholder="e.g. with food — as instructed by the prescriber"></textarea></label>
+      <label><span data-i18n="fNotes">Notes</span>
+        <textarea id="fNotes" dir="auto" rows="2" maxlength="500" data-i18n-placeholder="fNotesPh" placeholder="e.g. with food — as instructed by the prescriber"></textarea></label>
       <div class="row actions">
-        <button type="submit" class="btn primary">Save medication</button>
-        <button type="button" id="cancelEdit" class="btn ghost" hidden>Cancel edit</button>
+        <button type="submit" class="btn primary" data-i18n="saveMedication">Save medication</button>
+        <button type="button" id="cancelEdit" class="btn ghost" data-i18n="cancelEdit" hidden>Cancel edit</button>
       </div>
     </form>
   </section>
 
   <section aria-labelledby="reportH" class="card" id="reportSection">
-    <h2 id="reportH">Doctor report</h2>
-    <p class="muted">A printable summary to take to an appointment: medications, schedule, adherence and skipped / not-recorded doses.</p>
+    <h2 id="reportH" data-i18n="doctorReport">Doctor report</h2>
+    <p class="muted" data-i18n="reportIntro">A printable summary to take to an appointment: medications, schedule, adherence and skipped / not-recorded doses.</p>
     <div id="reportBody"></div>
-    <button type="button" id="printReport" class="btn primary no-print">Print / save as PDF</button>
+    <button type="button" id="printReport" class="btn primary no-print" data-i18n="printReport">Print / save as PDF</button>
   </section>
 
   <section aria-labelledby="dataH" class="card">
-    <h2 id="dataH">Reminders, backup &amp; data</h2>
+    <h2 id="dataH" data-i18n="dataH">Reminders, backup &amp; data</h2>
     <p id="notifyStatus" class="muted"></p>
     <div class="row actions">
-      <button type="button" id="notifyBtn" class="btn ghost">Allow notifications</button>
-      <button type="button" id="exportBtn" class="btn ghost">Export JSON backup</button>
-      <label class="btn ghost file-btn">Import JSON backup
+      <button type="button" id="notifyBtn" class="btn ghost" data-i18n="allowNotifications">Allow notifications</button>
+      <button type="button" id="exportBtn" class="btn ghost" data-i18n="exportBackup">Export JSON backup</button>
+      <label class="btn ghost file-btn"><span data-i18n="importBackup">Import JSON backup</span>
         <input id="importFile" type="file" accept="application/json,.json" class="sr-only"></label>
     </div>
     <div class="row actions">
-      <button type="button" id="demoData" class="btn ghost">Add demo data (labeled)</button>
-      <button type="button" id="clearAll" class="btn danger">Clear all data</button>
+      <button type="button" id="demoData" class="btn ghost" data-i18n="demoDataBtn">Add demo data (labeled)</button>
+      <button type="button" id="clearAll" class="btn danger" data-i18n="clearAllBtn">Clear all data</button>
     </div>
-    <p class="muted small">Everything is stored only in this browser (localStorage) — no account, no server, no tracking.
+    <p class="muted small" data-i18n="dataNote">Everything is stored only in this browser (localStorage) — no account, no server, no tracking.
     Export a backup before changing phones or clearing browser data. To install: use the Install button when it appears,
     or your browser menu &rarr; &ldquo;Add to Home screen&rdquo; / &ldquo;Install app&rdquo;.</p>
   </section>
 </main>
 
 <footer class="wrap muted small">
-  <p>DoseMate is a reminder and record-keeping tool only. It gives no medical advice and does not check
+  <p data-i18n="footerNote">DoseMate is a reminder and record-keeping tool only. It gives no medical advice and does not check
   drug interactions, doses or suitability. Always follow your prescriber&rsquo;s instructions.</p>
 </footer>
 </div>

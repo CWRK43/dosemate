@@ -106,3 +106,17 @@ body.patient{background:#000;color:#fff}
   #caregiverView{display:block!important}
   a{color:#000;text-decoration:none}
 }
+
+/* ===== Language switch (EN / فارسی) + Persian typography ===== */
+.lang-switch{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.lang-btn{appearance:none;border:none;background:transparent;color:var(--ink);font-weight:700;
+  padding:10px 16px;min-height:48px;min-width:64px;cursor:pointer}
+.lang-btn[aria-pressed="true"]{background:var(--blue);color:#fff}
+html[lang="fa"] body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Noto Naskh Arabic",Tahoma,sans-serif;line-height:1.7}
+html[lang="fa"] .patient-name{line-height:1.35}
+html[lang="fa"] .patient-when,html[lang="fa"] .patient-none{line-height:1.4}
+html[lang="fa"] .patient-brand{letter-spacing:0}
+#fTimes{text-align:left}
+.patient-lang{border-color:#fff;background:transparent}
+.patient-lang .lang-btn{color:#fff;font-size:1.3rem;min-height:60px;min-width:88px;padding:14px 22px}
+.patient-lang .lang-btn[aria-pressed="true"]{background:#fff;color:#000}
