@@ -1,5 +1,8 @@
 # DoseMate
 
+
+🌐 **Live:** https://cwrk43.github.io/dosemate/ · **All tools & guides:** https://cwrk43.github.io/
+
 **English** · [فارسی](README.fa.md)
 
 **A private, offline family medication schedule — with a caregiver mode for whoever
