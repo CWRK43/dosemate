@@ -1,40 +1,40 @@
 {
-    "background_color": "#eef4f9",
-    "description": "Private, offline family medication schedule with caregiver mode, a large-type patient mode, stock counting and a printable doctor report. English/Persian (فارسی). Reminder tool only, not medical advice. فقط یادآور است، نه توصیهٔ پزشکی.",
-    "dir": "ltr",
-    "display": "standalone",
-    "id": ".",
-    "icons": [
-        {
-            "purpose": "any",
-            "sizes": "192x192",
-            "src": "icon-192.png",
-            "type": "image/png"
-        },
-        {
-            "purpose": "any",
-            "sizes": "512x512",
-            "src": "icon-512.png",
-            "type": "image/png"
-        },
-        {
-            "purpose": "maskable",
-            "sizes": "512x512",
-            "src": "icon-maskable-512.png",
-            "type": "image/png"
-        },
-        {
-            "purpose": "any",
-            "sizes": "any",
-            "src": "icon.svg",
-            "type": "image/svg+xml"
-        }
-    ],
-    "lang": "en",
-    "name": "DoseMate — Family Medication Schedule",
-    "orientation": "portrait",
-    "scope": ".",
-    "short_name": "DoseMate",
-    "start_url": ".",
-    "theme_color": "#0b5cad"
+  "background_color": "#f7f5ef",
+  "description": "Private, offline family medication schedule with caregiver mode, a large-type patient mode, stock counting and a printable doctor report. English/Persian (فارسی). Reminder tool only, not medical advice. فقط یادآور است، نه توصیهٔ پزشکی.",
+  "dir": "ltr",
+  "display": "standalone",
+  "id": ".",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon-maskable-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "en",
+  "name": "DoseMate — Family Medication Schedule",
+  "orientation": "portrait",
+  "scope": ".",
+  "short_name": "DoseMate",
+  "start_url": ".",
+  "theme_color": "#0b1020"
 }

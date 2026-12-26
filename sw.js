@@ -3,7 +3,7 @@
    Bump VERSION on release. Cache names are prefixed so activation never
    deletes other apps' caches on a shared origin (e.g. a GitHub Pages
    user site hosting several tools under different subpaths). */
-const VERSION = "dosemate-v3";
+const VERSION = "dosemate-v4";
 const SHELL = [
   "./",
   "./index.html",

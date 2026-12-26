@@ -1,17 +1,19 @@
+<div align="center">
+
+<img src="preview.svg" alt="پیش‌نمایش DoseMate: حالت بیمار با خط درشت در کنار کارت‌های زمان‌بندی حالت مراقب" width="760">
+
 # DoseMate
 
+**زمان‌بندی خصوصی و آفلاین داروی خانواده؛ حالت مراقب و حالت بیمار با خط بسیار درشت. فقط یادآور است، نه توصیهٔ پزشکی.**
 
-🌐 **نسخهٔ زنده:** https://cwrk43.github.io/dosemate/ · **همهٔ ابزارها و آموزش‌ها:** https://cwrk43.github.io/
+![PWA](https://img.shields.io/badge/PWA-installable-0b1020?style=flat-square)
+![Offline](https://img.shields.io/badge/offline-after_first_load-067647?style=flat-square)
+![EN / فارسی](https://img.shields.io/badge/EN_%2F_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-bilingual-b45309?style=flat-square)
+![MIT](https://img.shields.io/badge/license-MIT-475467?style=flat-square)
 
-[English](README.md) · **فارسی**
+[نسخهٔ زنده](https://cwrk43.github.io/dosemate/) · [همهٔ ابزارها و آموزش‌ها](https://cwrk43.github.io/) · [English](README.md)
 
-**زمان‌بندی خصوصی و آفلاین داروی خانواده؛ با حالت مراقب برای کسی که قرص‌ها را
-مرتب می‌کند و حالت بیمار با خط بسیار درشت برای کسی که آن‌ها را می‌خورد.**
-رابط کاربری دوزبانه است: انگلیسی و فارسی (راست‌چین، با اعداد و تاریخ فارسی).
-انتخاب زبان با دکمهٔ «EN / فارسی» در هر دو حالت مراقب و بیمار انجام می‌شود و
-روی همان دستگاه ذخیره می‌شود.
-
-![پیش‌نمایش DoseMate: حالت بیمار با خط درشت و دکمهٔ بزرگ «خوردم» در کنار کارت‌های زمان‌بندی و موجودی حالت مراقب](preview.svg)
+</div>
 
 DoseMate یک برنامهٔ وب پیش‌رونده (PWA) قابل نصب است که با HTML و CSS و
 جاوااسکریپت ساده ساخته شده است. بدون حساب کاربری، بدون سرور، بدون ردیابی و

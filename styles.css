@@ -120,3 +120,178 @@ html[lang="fa"] .patient-brand{letter-spacing:0}
 .patient-lang{border-color:#fff;background:transparent}
 .patient-lang .lang-btn{color:#fff;font-size:1.3rem;min-height:60px;min-width:88px;padding:14px 22px}
 .patient-lang .lang-btn[aria-pressed="true"]{background:#fff;color:#000}
+
+/* ===== Midnight Atelier modernization (2026-12-26) =====
+   Light warm-paper caregiver tool under an ink-navy glass header; amber
+   primary, mint secondary. Patient mode stays huge and high-contrast;
+   the printable doctor report is re-asserted at the end. */
+:root{
+  --ink:#101828; --muted:#475467; --bg:#f7f5ef; --card:#fff;
+  --line:rgba(16,24,40,.12); --radius:22px;
+  --ma-amber:#ffb454; --ma-coral:#ff7a59; --ma-mint:#5ee0c0;
+  --ma-navy:#0b1020; --ma-navy2:#131c38;
+  --ma-shadow:0 1px 2px rgba(16,24,40,.05),0 14px 34px -14px rgba(11,16,32,.2);
+}
+body{
+  line-height:1.6;
+  background:
+    radial-gradient(760px 360px at 92% -80px,rgba(255,180,84,.22),transparent 62%),
+    radial-gradient(680px 340px at 2% 140px,rgba(94,224,192,.18),transparent 60%),
+    var(--bg);
+}
+html[lang="fa"] body{font-family:Tahoma,"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans Arabic","Noto Naskh Arabic",Arial,sans-serif;line-height:1.75}
+:focus-visible{outline:3px solid #b45309;outline-offset:3px}
+.topbar :focus-visible{outline:3px solid var(--ma-amber);outline-offset:3px}
+.wrap{padding:1.25rem 1rem 1.4rem}
+.topbar{
+  position:sticky;top:0;z-index:20;max-width:none;color:#fff;
+  padding:clamp(.95rem,3vw,1.5rem) max(1rem,calc((100% - 760px)/2));
+  background:
+    radial-gradient(560px 240px at 88% -70px,rgba(255,180,84,.4),transparent 62%),
+    radial-gradient(520px 240px at 4% -60px,rgba(94,224,192,.3),transparent 60%),
+    linear-gradient(120deg,rgba(11,16,32,.96),rgba(19,28,56,.93));
+  -webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid rgba(255,255,255,.1);
+  box-shadow:0 14px 34px -18px rgba(11,16,32,.55);
+}
+.brand{gap:1rem;min-width:0}
+.brand img{
+  width:52px;height:52px;padding:6px;border-radius:16px;flex:none;
+  background:linear-gradient(135deg,var(--ma-amber),var(--ma-coral));
+  border:1px solid rgba(255,255,255,.25);box-shadow:0 10px 24px -8px rgba(255,122,89,.65);
+}
+.brand h1{font-size:clamp(1.6rem,4.5vw,2.15rem);font-weight:800;line-height:1.08;letter-spacing:-.02em}
+html[lang="fa"] .brand h1{letter-spacing:normal}
+.brand p{color:#b9c4e8;font-size:.98rem;margin-top:.25rem}
+.top-actions{gap:.65rem;align-items:center}
+.lang-switch{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:999px;padding:4px;gap:4px;overflow:visible;
+}
+.lang-btn{
+  border-radius:999px;color:#d6def5;padding:.5rem 1.05rem;min-height:44px;min-width:0;
+  transition:background .18s,color .18s,transform .18s;
+}
+.lang-btn:hover{color:#fff;transform:translateY(-1px)}
+.lang-btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--ma-amber),var(--ma-coral));color:#201304}
+.disclaimer{
+  margin:1.15rem auto .2rem;padding:.95rem 1.1rem;line-height:1.65;
+  background:#fff7e6;border:1px solid #e3b341;border-inline-start:5px solid #b45309;border-radius:16px;
+}
+.card{
+  border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.15rem,3vw,1.6rem);margin:0 0 1.15rem;box-shadow:var(--ma-shadow);
+}
+.card h2{
+  font-size:clamp(1.22rem,2.6vw,1.45rem);font-weight:780;letter-spacing:-.015em;
+  margin:0 0 1rem;padding-bottom:.65rem;border-bottom:1px solid var(--line);
+}
+html[lang="fa"] .card h2{letter-spacing:normal}
+.banner{
+  background:#fff7e6;border:1px solid #e3b341;border-inline-start:5px solid #b45309;
+  border-radius:16px;padding:.9rem 1.05rem;line-height:1.6;
+}
+.empty{
+  border:1.5px dashed #d0d5dd;border-radius:18px;padding:1.8rem 1.1rem;text-align:center;
+  background:linear-gradient(180deg,#fffdf7,var(--bg));color:var(--muted);line-height:1.65;
+}
+.btn{
+  border:1.5px solid #d0d5dd;background:#fff;color:var(--ink);border-radius:999px;
+  padding:.7rem 1.3rem;min-height:48px;font-weight:700;
+  transition:transform .18s,box-shadow .18s,border-color .18s,background .18s;
+}
+.btn:hover{border-color:#b45309;transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(11,16,32,.35)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:none}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+.btn.primary{
+  background:linear-gradient(135deg,var(--ma-amber),var(--ma-coral));
+  border-color:transparent;color:#201304;box-shadow:0 12px 26px -10px rgba(255,122,89,.75);
+}
+.btn.primary:hover{background:linear-gradient(135deg,var(--ma-amber),var(--ma-coral));filter:saturate(1.08)}
+.topbar .btn.ghost,.topbar #installBtn{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.28)}
+.topbar .btn.ghost:hover,.topbar #installBtn:hover{border-color:var(--ma-amber);background:rgba(255,255,255,.14)}
+.btn.danger{background:#fff1f0;color:#b42318;border-color:#f3b8b3}
+.btn.taken{
+  background:linear-gradient(135deg,#067647,#0e9f6e);border-color:transparent;color:#fff;
+  box-shadow:0 12px 26px -12px rgba(6,118,71,.7);
+}
+.file-btn:focus-within{outline:3px solid #b45309;outline-offset:3px}
+.hint{line-height:1.6}
+.toast{
+  border-radius:999px;padding:.85rem 1.4rem;background:var(--ma-navy);color:#fff;
+  border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 40px -14px rgba(11,16,32,.6);
+}
+.dose,.med{
+  border:1px solid var(--line);border-radius:18px;padding:1.05rem 1.15rem;margin:0 0 .85rem;
+  background:#fff;transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.dose:hover,.med:hover{transform:translateY(-2px);border-color:rgba(180,83,9,.4);box-shadow:0 16px 32px -16px rgba(11,16,32,.3)}
+.dose.taken{background:rgba(94,224,192,.16);border-color:rgba(6,118,71,.4)}
+.dose.overdue,.med.low{background:#fff7e6;border-color:#e3b341}
+.dose-time{font-size:1.45rem;font-weight:800}
+.dose-name{font-size:1.18rem;font-weight:750}
+.dose-detail,.dose-notes{line-height:1.6}
+.adherence{border-top:1px solid var(--line);margin-top:1rem;padding-top:.9rem;line-height:1.65}
+.refill input{
+  padding:.8rem 1rem;border:1.5px solid #667085;border-radius:14px;min-height:52px;
+}
+form label{margin:0 0 1rem;font-weight:650}
+form input,form textarea{
+  margin-top:.45rem;padding:.85rem 1rem;min-height:52px;
+  border:1.5px solid #667085;border-radius:14px;background:#fff;
+  transition:border-color .18s,box-shadow .18s;
+}
+form input:hover,form textarea:hover{border-color:#667085}
+form input:focus,form textarea:focus{border-color:#b45309;box-shadow:0 0 0 4px rgba(255,180,84,.35)}
+.row{gap:.9rem}
+#reportBody{line-height:1.7}
+#reportBody li{margin:.4rem 0}
+footer{padding:.6rem 0 2.4rem;color:var(--muted);line-height:1.65}
+/* Patient mode: same huge type, Midnight Atelier surfaces. */
+body.patient{background:var(--ma-navy)}
+#patientView{
+  background:
+    radial-gradient(720px 380px at 85% -60px,rgba(255,180,84,.3),transparent 62%),
+    radial-gradient(680px 380px at 8% 108%,rgba(94,224,192,.26),transparent 60%),
+    linear-gradient(160deg,var(--ma-navy),var(--ma-navy2));
+}
+.patient-brand{color:var(--ma-mint)}
+.patient-when{color:var(--ma-amber)}
+.patient-sub{color:#d6def5}
+.patient-taken{
+  border-radius:28px;background:linear-gradient(135deg,var(--ma-mint),#34c9a3);color:#04231b;
+  box-shadow:0 22px 48px -16px rgba(94,224,192,.65);
+  transition:transform .18s,box-shadow .18s;
+}
+.patient-taken:hover{transform:translateY(-2px)}
+.patient-taken:active{transform:scale(.98)}
+.patient-exit{border-radius:999px;border-color:rgba(255,255,255,.75)}
+.patient-disclaimer{color:#d0d5dd;line-height:1.65}
+.patient-lang{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.4)}
+.patient-lang .lang-btn{color:#fff}
+.patient-lang .lang-btn[aria-pressed="true"]{background:#fff;color:#000}
+@media (max-width:520px){
+  .brand img{width:46px;height:46px}
+  .top-actions{width:100%}
+  .top-actions .btn{flex:1}
+  .wrap{padding:1rem .85rem 1.2rem}
+  .card{border-radius:18px}
+  .dose-actions{width:100%}
+  .dose-actions .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  *:hover{transform:none!important}
+}
+/* Print safety: doctor report only, no shell decoration. */
+@media print{
+  body{background:#fff;color:#000}
+  .topbar,.disclaimer,footer,.no-print,.toast{display:none!important}
+  .card{display:none;box-shadow:none;border:none;padding:0;transform:none}
+  #reportSection{display:block}
+  #patientView{display:none!important}
+  #caregiverView{display:block!important}
+}
+
+/* Hidden state must win over .btn/.facts/.card display rules. */
+[hidden]{display:none!important}

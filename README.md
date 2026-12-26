@@ -1,15 +1,19 @@
+<div align="center">
+
+<img src="preview.svg" alt="DoseMate preview: patient mode with very large type beside caregiver schedule cards" width="760">
+
 # DoseMate
 
+**A private, offline family medication schedule — caregiver mode plus a very-large-type patient mode. Reminder only, not medical advice.**
 
-🌐 **Live:** https://cwrk43.github.io/dosemate/ · **All tools & guides:** https://cwrk43.github.io/
+![PWA](https://img.shields.io/badge/PWA-installable-0b1020?style=flat-square)
+![Offline](https://img.shields.io/badge/offline-after_first_load-067647?style=flat-square)
+![EN / فارسی](https://img.shields.io/badge/EN_%2F_%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-bilingual-b45309?style=flat-square)
+![MIT](https://img.shields.io/badge/license-MIT-475467?style=flat-square)
 
-**English** · [فارسی](README.fa.md)
+[Live app](https://cwrk43.github.io/dosemate/) · [All tools & guides](https://cwrk43.github.io/) · [فارسی](README.fa.md)
 
-**A private, offline family medication schedule — with a caregiver mode for whoever
-organizes the pills, and a very-large-type patient mode for whoever takes them.
-Bilingual English/Persian (فارسی) interface.**
-
-![DoseMate preview: patient mode with huge type and a giant “I took it” button, beside caregiver schedule and stock cards](preview.svg)
+</div>
 
 DoseMate is an installable Progressive Web App (PWA) built with vanilla HTML, CSS and
 JavaScript. No account, no server, no tracking, no external requests: everything is
